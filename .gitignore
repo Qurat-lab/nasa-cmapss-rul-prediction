@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+develop-eggs/
+dist/
+.env
+.venv
+venv/
+ENV/
+data/*.txt
+results/*
+!results/.gitkeep
+.vscode/
+.idea/
+*.swp
